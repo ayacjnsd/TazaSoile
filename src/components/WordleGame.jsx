@@ -1,0 +1,1 @@
+export default function WordleGame(){ return <div>WordleGame</div> }

@@ -1,0 +1,1 @@
+export default function VideoLesson(){ return <div>VideoLesson</div> }
